@@ -54,7 +54,7 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "better-sqlite3": "^12.9.0"
   },
   "engines": {
